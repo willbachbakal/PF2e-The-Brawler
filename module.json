@@ -1,6 +1,6 @@
 {
-  "id": "",
-  "title": "",
+  "id": "the-brawler",
+  "title": "The Brawler",
   "version": "#{VERSION}#",
   "library": "false",
   "compatibility": {
@@ -20,7 +20,7 @@
       }
     }
   },
-  "description": "",
+  "description": "A fighter class archetype for Pathfinder Second Edition, focusing on unarmed combat and unarmored defense.",
   "authors": [
     {
       "name": "Teridax68",
@@ -29,9 +29,9 @@
   ],
   "packs": [
     {
-      "name": "",
-      "label": "",
-      "path": "packs/",
+      "name": "the-brawler",
+      "label": "The Brawler",
+      "path": "packs/the-brawler",
       "type": "Item",
       "system": "pf2e",
       "flags": {}
@@ -44,5 +44,5 @@
   "manifest": "#{MANIFEST}#",
   "download": "#{DOWNLOAD}#",
   "license": "LICENSE",
-  "readme": ""
+  "readme": "https://homebrewery.naturalcrit.com/share/V_KRtwvTIaQc"
 }
